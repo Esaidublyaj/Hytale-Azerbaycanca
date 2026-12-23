@@ -25,9 +25,9 @@ Oyuna gələn yenilənmələri yükləməzdən əvvəl modu silmək lazımdır. 
 
 1. Hytale Launcher-i açın. Sol altdakı Play/Oyna düyməsinin yanındakı çarx işarəsinə basın.
 
-2. İngiliscə Launcher üçün izah: "Open Directory"... bölməsindəki "Hytale Install" düyməsinə basın.
+2. İngiliscə Launcher üçün izah: "Open Directory..." bölməsindəki "Hytale Install" düyməsinə basın.
 
-2.1 Türkcə Launcher üçün izah: "Dizini Aç"... bölməsindəki "Hytale Yükle" düyməsinə basın.
+2.1 Türkcə Launcher üçün izah: "Dizini Aç..." bölməsindəki "Hytale Yükle" düyməsinə basın.
 
 ### B) Quraşdırma
 
