@@ -1,3 +1,4 @@
+<img width="1920" height="995" alt="Ekran Görüntüsü" src="https://github.com/user-attachments/assets/d66ff8f0-4571-4c1f-b093-a382c7cd2698" />
 # Hytale Azərbaycanca Lokalizasiya
 
 **Hazırlayan:** İsa Səfərli  
