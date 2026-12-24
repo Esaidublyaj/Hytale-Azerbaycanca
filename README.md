@@ -47,6 +47,27 @@ Oyuna gələn yenilənmələri yükləməzdən əvvəl modu silmək lazımdır. 
 
 ---
 
+## QURAŞDIRMA (ƏL ilə):
+Əgər qur-sil.bat proqramına güvənmirsinizsə alternativ olaraq əl ilə quraşdırmanı izah edirəm.
+
+### A) Quraşdırma adresinə girmək
+
+1. Hytale Launcher-i açın. Sol altdakı Play/Oyna düyməsinin yanındakı çarx işarəsinə basın.
+
+2. İngiliscə Launcher üçün izah: "Open Directory..." bölməsindəki "Hytale Install" düyməsinə basın.
+
+2.1 Türkcə Launcher üçün izah: "Dizini Aç..." bölməsindəki "Hytale Yükle" düyməsinə basın.
+
+### B) Quraşdırma
+
+3. Açılan pəncərədən sonra bu adresə girin (...Hytale\install\release\package\game\latest\Client\Data)
+
+(Tövsiyə edirəm ki, bu adresdəki Shared qovluğunu ayrı bir yerdə yedəkləyəsiniz. Çünki mod qurulu ikən oyunu yeniləmək olmur. Yenilənmələri yükləyə bilmək üçün mod silinməli və orijinal fayllar geri yüklənməlidir).
+
+4. Verdiyim "Qur-Sil" qovluğundakı "Shared" qovluğu açdığınız həmin adresə (...latest\Client\Data) atın. Hədəfdəki faylları dəyişdir seçimini basın.
+
+---
+
 ## Tərcümə haqqında:
 
 Google Gemini süni intellekti ilə lokalizasiya edilmişdir. Tərcümə xətalarını əl ilə redaktə etmişəm. Tək başıma etdiyim üçün gözdən qaçan xətalar ola bilər. Yoxladığım (5+ saat oynanış) qədərilə problem yoxdur.
