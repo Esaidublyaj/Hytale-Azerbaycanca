@@ -62,7 +62,7 @@ Oyuna gələn yenilənmələri yükləməzdən əvvəl modu silmək lazımdır. 
 
 3. Açılan pəncərədən sonra bu adresə girin (...Hytale\install\release\package\game\latest\Client\Data)
 
-(Tövsiyə edirəm ki, bu adresdəki Shared qovluğunu ayrı bir yerdə yedəkləyəsiniz. Çünki mod qurulu ikən oyunu yeniləmək olmur. Yenilənmələri yükləyə bilmək üçün mod silinməli və orijinal fayllar geri yüklənməlidir).
+(Tövsiyə edirəm ki, bu adresdəki Shared qovluğunu ayrı bir yerdə nüsxələyəsiniz. Çünki mod qurulu ikən oyunu yeniləmək olmur. Yenilənmələri yükləyə bilmək üçün mod silinməli və orijinal fayllar geri yüklənməlidir).
 
 4. Verdiyim "Qur-Sil" qovluğundakı "Shared" qovluğu açdığınız həmin adresə (...latest\Client\Data) atın. Hədəfdəki faylları dəyişdir seçimini basın.
 
